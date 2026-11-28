@@ -1,0 +1,3 @@
+100|Khalid|3|Fracture
+101|Naif|2|Fever
+102|Nora Ahmed |1|Chest Pain
